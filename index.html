@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AiMine Portal — All Creative AI Power in One Portal</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0F172A;
+      color: #fff;
+      overflow-x: hidden;
+    }
+    header {
+      position: relative;
+      text-align: center;
+      padding: 150px 20px;
+      overflow: hidden;
+    }
+    header video, header canvas {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      object-fit: cover;
+      z-index: -2;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(15,23,42,0.6), #0F172A 80%);
+      z-index: -1;
+    }
+    h1 { font-size: 2.8rem; font-weight: 700; color: #fff; }
+    p { color: #d0d7e0; margin-top: 10px; line-height: 1.6; }
+    button, .btn {
+      background-color: #5B8DEF;
+      color: #000;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 30px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+      display: inline-block;
+      text-decoration: none;
+    }
+    button:hover, .btn:hover { transform: scale(1.05); box-shadow: 0 0 15px rgba(91,141,239,0.6); }
+    section { padding: 80px 20px; text-align: center; }
+    h2 { font-size: 1.8rem; margin-bottom: 20px; }
+    .grid {
+      display: grid;
+      gap: 20px;
+      justify-content: center;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      margin-top: 40px;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 30px;
+      backdrop-filter: blur(10px);
+      transition: 0.3s;
+    }
+    .card:hover { transform: translateY(-6px); box-shadow: 0 0 20px rgba(91,141,239,0.3); }
+    iframe { border: none; border-radius: 12px; width: 100%; }
+    footer {
+      background-color: #060f22;
+      text-align: center;
+      padding: 30px 20px;
+      color: #9aa3b8;
+      font-size: 0.9rem;
+    }
+    a.link {
+      display: block;
+      color: #5B8DEF;
+      text-decoration: none;
+      margin-top: 6px;
+      font-weight: 500;
+    }
+    canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: -2;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <canvas id="particles"></canvas>
+    <h1>All Creative AI Power in One Portal</h1>
+    <p>AiMine helps you turn text into videos, images, and voices — no coding, no limits.</p>
+    <br><br>
+    <a href="#generators" class="btn">Start Now</a>
+  </header>
+
+  <section id="about">
+    <h2>AI Portal for Local Creators & Entrepreneurs</h2>
+    <p>AiMine connects multiple AI generators worldwide — from text-to-video, image-to-video, to text-to-speech — in one place.<br>
+      We empower creators, small businesses, and individuals to produce professional content without expensive tools.</p>
+  </section>
+
+  <section id="generators">
+    <h2>Explore AI Tools</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>🎨 Text → Image</h3>
+        <a href="https://getimg.ai" target="_blank" class="link">Getimg.ai</a>
+        <a href="https://fotor.com" target="_blank" class="link">Fotor</a>
+        <a href="https://ratu.ai" target="_blank" class="link">Ratu AI</a>
+      </div>
+      <div class="card">
+        <h3>🎬 Text → Video</h3>
+        <a href="https://nanoimg.io" target="_blank" class="link">NanoImg.io</a>
+        <a href="https://yeschat.ai" target="_blank" class="link">YesChat AI</a>
+        <a href="https://kapwing.com" target="_blank" class="link">Kapwing AI</a>
+      </div>
+      <div class="card">
+        <h3>🧍 Avatar / Image → Video</h3>
+        <a href="https://hailuoai.alibaba.com" target="_blank" class="link">Hailuo AI</a>
+        <a href="https://turboai.id" target="_blank" class="link">TurboAI.id</a>
+        <a href="https://runwayml.com" target="_blank" class="link">Runway ML</a>
+      </div>
+      <div class="card">
+        <h3>🔈 Text → Speech</h3>
+        <a href="https://voicemaker.in" target="_blank" class="link">Voicemaker.in</a>
+      </div>
+    </div>
+    <p style="margin-top:30px;">All these tools are free to use — directly from the AiMine Portal.</p>
+  </section>
+
+  <section id="prompt">
+    <h2>Need Help Writing Prompts?</h2>
+    <p>Use our integrated AI chat to generate optimized text prompts before sending them to your chosen generator.</p>
+    <div style="margin-top:30px;">
+      <iframe src="https://chat.z.ai" width="100%" height="500"></iframe>
+    </div>
+  </section>
+
+  <section id="templates">
+    <h2>AI Video Templates Ready to Use</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Cafe Promo</h3>
+        <p>A short promotional video template for local cafes.</p>
+        <a href="https://wa.me/6282261820498" target="_blank" class="btn">Order This Template</a>
+      </div>
+      <div class="card">
+        <h3>Cinematic Nature Tour</h3>
+        <p>A stunning cinematic video template for tourism content.</p>
+        <a href="https://wa.me/6282261820498" target="_blank" class="btn">Order This Template</a>
+      </div>
+      <div class="card">
+        <h3>Small Business Testimonial</h3>
+        <p>A testimonial video template for entrepreneurs.</p>
+        <a href="https://wa.me/6282261820498" target="_blank" class="btn">Order This Template</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Want Your Own AI Website?</h2>
+    <p>Contact the AiMine team to create your own AI-powered website.</p>
+    <br>
+    <a href="https://wa.me/6282261820498" target="_blank" class="btn">Contact Us</a>
+  </section>
+
+  <footer>
+    © 2025 AiMine Portal — Built with AI for Limitless Creativity.
+  </footer>
+
+  <script>
+    const canvas = document.getElementById('particles');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = document.querySelector('header').offsetHeight;
+    }
+
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    function initParticles() {
+      particles = [];
+      const count = Math.floor(canvas.width / 6);
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 1.5,
+          dx: (Math.random() - 0.5) * 0.3,
+          dy: (Math.random() - 0.5) * 0.3,
+        });
+      }
+    }
+
+    function draw() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = '#5B8DEF';
+      particles.forEach(p => {
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+        p.x += p.dx;
+        p.y += p.dy;
+        if (p.x < 0 || p.x > canvas.width) p.dx *= -1;
+        if (p.y < 0 || p.y > canvas.height) p.dy *= -1;
+      });
+      requestAnimationFrame(draw);
+    }
+
+    initParticles();
+    draw();
+  </script>
+</body>
+</html>
